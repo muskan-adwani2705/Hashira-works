@@ -1,0 +1,15 @@
+TEST CASE 1 OUTPUT
+Recovered Secret: 3
+Correct shares: [ 1, 2, 3, 6 ]
+Wrong shares: None
+
+TEST CASE 2 OUTPUT
+Recovered Secret: -6732423597206204219
+Correct shares: [
+  '1', '2', '3',
+  '4', '5', '6',
+  '7'
+]
+Wrong share detected at x=8 with value 58725075613853302784
+Wrong share detected at x=9 with value 117852986202006519808
+Wrong share detected at x=10 with value 220003896831595315200
